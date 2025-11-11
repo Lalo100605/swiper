@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+}
+
+/* Tamaño del contenedor del Swiper */
+.swiper {
+  width: 600px;
+  height: 300px;
+  margin: 40px auto; /* Centrar el slider */
+}
+
+/* Estilo de cada slide */
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  background-color: #ddd;
+  border-radius: 10px;
+}
